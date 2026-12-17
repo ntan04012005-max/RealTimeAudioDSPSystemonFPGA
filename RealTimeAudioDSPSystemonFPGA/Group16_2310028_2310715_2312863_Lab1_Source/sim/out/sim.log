@@ -1,0 +1,195 @@
+# do run_all.do 
+# ../rtl
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nco
+# -- Compiling module sine_rom
+# -- Compiling module ecg_rom
+# -- Compiling module wave_shaper
+# -- Compiling module noise_gen
+# -- Compiling module mixer
+# -- Compiling module wave_core
+# -- Compiling module i2s_tx
+# -- Compiling module i2c_master_wr
+# -- Compiling module codec_init
+# -- Compiling module debounce
+# -- Compiling module control_unit
+# -- Compiling module hex_display
+# -- Compiling module bin2bcd
+# -- Compiling module seg7
+# -- Compiling module wavegen_top
+# -- Compiling module reset_sync
+# -- Compiling module pll_12m
+# -- Compiling module wm8731_model
+# -- Compiling module tb_nco
+# -- Compiling module tb_wave_shaper
+# -- Compiling module tb_noise
+# -- Compiling module tb_mixer
+# -- Compiling module tb_debounce
+# -- Compiling module tb_control_unit
+# -- Compiling module tb_hex_display
+# -- Compiling module tb_codec_init
+# -- Compiling module tb_i2s_tx
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_nco
+# 	tb_wave_shaper
+# 	tb_noise
+# 	tb_mixer
+# 	tb_debounce
+# 	tb_control_unit
+# 	tb_hex_display
+# 	tb_codec_init
+# 	tb_i2s_tx
+# 	tb_top
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_nco 
+# === tb_nco ===
+#   f =     1 Hz :     0 cycles in 1 s (ideal 1.0000)
+#   f =    50 Hz :    49 cycles in 1 s (ideal 49.9997)
+#   f =   440 Hz :   439 cycles in 1 s (ideal 439.9976)
+#   f =  1000 Hz :   999 cycles in 1 s (ideal 999.9946)
+#   f =  5000 Hz :  4999 cycles in 1 s (ideal 4999.9729)
+#   f = 12345 Hz : 12344 cycles in 1 s (ideal 12344.9330)
+#   f = 20000 Hz : 19999 cycles in 1 s (ideal 19999.8915)
+# RESULT tb_nco PASS (12 checks)
+# ** Note: $finish    : tb_nco.v(72)
+#    Time: 3360270 ns  Iteration: 1  Instance: /tb_nco
+# Break in Module tb_nco at tb_nco.v line 72
+# Stopped at tb_nco.v line 72 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_wave_shaper 
+# === tb_wave_shaper ===
+#   square duty set 10 % -> measured 10.0 %
+#   square duty set 25 % -> measured 25.0 %
+#   square duty set 50 % -> measured 50.0 %
+#   square duty set 75 % -> measured 75.0 %
+#   square duty set 90 % -> measured 90.0 %
+# RESULT tb_wave_shaper PASS (17 checks)
+# ** Note: $finish    : tb_wave_shaper.v(108)
+#    Time: 303666 ns  Iteration: 0  Instance: /tb_wave_shaper
+# Break in Module tb_wave_shaper at tb_wave_shaper.v line 108
+# Stopped at tb_wave_shaper.v line 108 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_noise 
+# === tb_noise ===
+#   white 24 kHz: mean 32.0, std 19055.2 (uniform ideal 18918)
+#   white 1 kHz: 170 changes in 8192 samples (ideal 170.7)
+#   tone 3 kHz: 1023 zero crossings (ideal 1024)
+# RESULT tb_noise PASS (4 checks)
+# ** Note: $finish    : tb_noise.v(98)
+#    Time: 12287986 ns  Iteration: 0  Instance: /tb_noise
+# Break in Module tb_noise at tb_noise.v line 98
+# Stopped at tb_noise.v line 98 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_mixer 
+# === tb_mixer ===
+#   ok   max wave, unity gain -> 32767
+#   ok   min wave, unity gain -> -32768
+#   ok   half gain -> 10000
+#   ok   zero gain -> 0
+#   ok   noise disabled is ignored -> 10000
+#   ok   overflow + : must clip to +FS -> 32767 (clipped)
+#   ok   overflow - : must clip to -FS -> -32768 (clipped)
+#   ok   small overflow + -> 32767 (clipped)
+#   ok   small overflow - -> -32768 (clipped)
+#   ok   opposite signs, no clip -> 25000
+#   ok   -1 stays -1 -> -1
+# RESULT tb_mixer PASS (3011 checks)
+# ** Note: $finish    : tb_mixer.v(70)
+#    Time: 30116 ns  Iteration: 0  Instance: /tb_mixer
+# Break in Module tb_mixer at tb_mixer.v line 70
+# Stopped at tb_mixer.v line 70 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_debounce 
+# === tb_debounce ===
+#   short glitch           -> 0 press(es)
+#   bouncy press/release   -> 1 press(es)
+#   hold for 5000 clk      -> 6 press(es) (1 + auto-repeat)
+# RESULT tb_debounce PASS (3 checks)
+# ** Note: $finish    : tb_debounce.v(76)
+#    Time: 79605 ns  Iteration: 1  Instance: /tb_debounce
+# Break in Module tb_debounce at tb_debounce.v line 76
+# Stopped at tb_debounce.v line 76 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_control_unit 
+# === tb_control_unit ===
+#   defaults: F=1000 A=12 d=50 n=4 r=5000, wave_inc=89478000
+#   frequency clamps at 1 .. 20000 Hz
+# RESULT tb_control_unit PASS (21 checks)
+# ** Note: $finish    : tb_control_unit.v(118)
+#    Time: 7160 ns  Iteration: 1  Instance: /tb_control_unit
+# Break in Module tb_control_unit at tb_control_unit.v line 118
+# Stopped at tb_control_unit.v line 118 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_hex_display 
+# === tb_hex_display ===
+#   value  1000 target 0 -> [F 1000]
+#   value 20000 target 0 -> [F20000]
+#   value     1 target 0 -> [F    1]
+#   value    12 target 1 -> [A   12]
+#   value     0 target 1 -> [A    0]
+#   value    25 target 2 -> [d   25]
+#   value    16 target 3 -> [n   16]
+#   value  5000 target 4 -> [r 5000]
+#   value 10203 target 4 -> [r10203]
+#   value 99999 target 0 -> [F99999]
+#   value     7 target 6 -> [F    7]
+# RESULT tb_hex_display PASS (11 checks)
+# ** Note: $finish    : tb_hex_display.v(58)
+#    Time: 110 ns  Iteration: 0  Instance: /tb_hex_display
+# Break in Module tb_hex_display at tb_hex_display.v line 58
+# Stopped at tb_hex_display.v line 58 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_codec_init 
+# === tb_codec_init ===
+# [WM8731 40125000 ns] R15 <= 0x000
+# [WM8731 81126000 ns] R6 <= 0x012
+# [WM8731 122126000 ns] R0 <= 0x017
+# [WM8731 163126000 ns] R1 <= 0x017
+# [WM8731 204127000 ns] R2 <= 0x079
+# [WM8731 245127000 ns] R3 <= 0x079
+# [WM8731 286127000 ns] R4 <= 0x012
+# [WM8731 327128000 ns] R5 <= 0x000
+# [WM8731 368128000 ns] R7 <= 0x00a
+# [WM8731 409128000 ns] R8 <= 0x001
+# [WM8731 450129000 ns] R9 <= 0x001
+# [WM8731 491129000 ns] R6 <= 0x002
+#   12 writes decoded, nack_seen=0, finished after 5924 clk
+#   NACK test: nack_seen=1
+# RESULT tb_codec_init PASS (17 checks)
+# ** Note: $finish    : tb_codec_init.v(76)
+#    Time: 988132905 ps  Iteration: 1  Instance: /tb_codec_init
+# Break in Module tb_codec_init at tb_codec_init.v line 76
+# Stopped at tb_codec_init.v line 76 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_i2s_tx 
+# === tb_i2s_tx ===
+#   301 frames sent, 300 left / 300 right words decoded, 0 mismatches
+#   LRCK period = 250 clk -> fs = 48000.0 Hz, BCLK per channel errors = 0
+# RESULT tb_i2s_tx PASS (4 checks)
+# ** Note: $finish    : tb_i2s_tx.v(85)
+#    Time: 6261508425 ps  Iteration: 1  Instance: /tb_i2s_tx
+# Break in Module tb_i2s_tx at tb_i2s_tx.v line 85
+# Stopped at tb_i2s_tx.v line 85 
+# vsim -c -voptargs=+acc -onfinish stop -quiet work.tb_top 
+# === tb_top (virtual oscilloscope) ===
+# [WM8731 53459000 ns] R15 <= 0x000
+# [WM8731 94459000 ns] R6 <= 0x012
+# [WM8731 135459000 ns] R0 <= 0x017
+# [WM8731 176460000 ns] R1 <= 0x017
+# [WM8731 217460000 ns] R2 <= 0x079
+# [WM8731 258460000 ns] R3 <= 0x079
+# [WM8731 299461000 ns] R4 <= 0x012
+# [WM8731 340461000 ns] R5 <= 0x000
+# [WM8731 381461000 ns] R7 <= 0x00a
+# [WM8731 422462000 ns] R8 <= 0x001
+# [WM8731 463462000 ns] R9 <= 0x001
+# [WM8731 504462000 ns] R6 <= 0x002
+#   codec configured: 12 register writes, display reads F 1000
+#   sine 1 kHz: 960 samples, zero-cross f ~ 1000 Hz, min -6291200, max 6290944, positive 50.0 %
+#   square 1 kHz 50%: 960 samples, zero-cross f ~ 1000 Hz, min -6291456, max 6291200, positive 47.9 %
+#   square 1 kHz 25%: 960 samples, zero-cross f ~ 1000 Hz, min -6291456, max 6291200, positive 25.0 %
+#   triangle 1 kHz: 960 samples, zero-cross f ~ 1000 Hz, min -6283008, max 6283008, positive 50.0 %
+#   sawtooth 1 kHz: 960 samples, zero-cross f ~ 1000 Hz, min -6036480, max 6285568, positive 50.0 %
+#   sine 2 kHz: 960 samples, zero-cross f ~ 2000 Hz, min -6244096, max 6243840, positive 50.0 %
+#   ECG 100 Hz: 1440 samples, zero-cross f ~ 200 Hz, min -1522688, max 5768448, positive 59.0 %
+#   sine 1 kHz + white noise: 960 samples, zero-cross f ~ 1000 Hz, min -8274688, max 8302080, positive 50.7 %
+#   sine 1 kHz + 5 kHz tone: 960 samples, zero-cross f ~ 1000 Hz, min -8164864, max 8164608, positive 50.0 %
+#   full scale sine + full scale tone: 960 samples, zero-cross f ~ 5000 Hz, min -8388608, max 8388352, positive 50.0 %
+# RESULT tb_top PASS (37 checks)
+# ** Note: $finish    : tb_top.v(219)
+#    Time: 213158996925 ps  Iteration: 3  Instance: /tb_top
+# Break in Module tb_top at tb_top.v line 219
+# Stopped at tb_top.v line 219 

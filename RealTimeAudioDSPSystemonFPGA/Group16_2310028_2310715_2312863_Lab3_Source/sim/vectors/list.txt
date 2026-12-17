@@ -1,0 +1,9 @@
+impulse_flat 2048
+impulse_bass_p12 2048
+impulse_mid_m12 2048
+impulse_treble_p12 2048
+tones3 33600
+chirp_log 48000
+fullscale_boost 4800
+music 96000
+random_settings 9600

@@ -1,0 +1,25 @@
+# Reading D:/altera/modelsim_ase/tcl/vsim/pref.tcl 
+# do out/shots/08_control_unit.do 
+# 0
+# vsim -voptargs=+acc -onfinish stop work.tb_control_unit 
+# Loading work.tb_control_unit
+# Loading work.control_unit
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+# 
+#           File in use by: nguye  Hostname: ANNGUYEN  ProcessID: 15852
+# 
+#           Attempting to use alternate WLF file "./wlftw0mqsx".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+# 
+#           Using alternate file: ./wlftw0mqsx
+# 
+# === tb_control_unit ===
+#   defaults: F=1000 A=12 d=50 n=4 r=5000, wave_inc=89478000
+#   frequency clamps at 1 .. 20000 Hz
+# RESULT tb_control_unit PASS (21 checks)
+# ** Note: $finish    : tb_control_unit.v(118)
+#    Time: 7160 ns  Iteration: 1  Instance: /tb_control_unit
+# Break in Module tb_control_unit at tb_control_unit.v line 118
+# 0
+# 0
+# 0

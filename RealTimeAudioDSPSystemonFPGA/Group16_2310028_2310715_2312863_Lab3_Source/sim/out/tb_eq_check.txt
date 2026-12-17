@@ -1,0 +1,25 @@
+codec left == right in every frame: True
+scene 1 Line-in, flat           : 960 frames, gains +0/+0/+0 dB, hr12=0, bypass=0, max |out - model| = 0
+        100 Hz  -12.0 ->  -18.1 dBFS ( -6.0 dB) |  1000 Hz  -12.1 ->  -18.1 dBFS ( -6.0 dB) | 10000 Hz  -14.1 ->  -20.1 dBFS ( -6.0 dB)
+scene 2 bass +12 dB             : 960 frames, gains +12/+0/+0 dB, hr12=0, bypass=0, max |out - model| = 0
+        100 Hz  -12.0 ->   -6.2 dBFS ( +5.8 dB) |  1000 Hz  -12.1 ->  -18.0 dBFS ( -5.9 dB) | 10000 Hz  -14.1 ->  -20.1 dBFS ( -6.0 dB)
+scene 3 mid -12 dB              : 960 frames, gains +0/-12/+0 dB, hr12=0, bypass=0, max |out - model| = 0
+        100 Hz  -12.0 ->  -18.2 dBFS ( -6.2 dB) |  1000 Hz  -12.1 ->  -29.9 dBFS (-17.8 dB) | 10000 Hz  -14.1 ->  -20.2 dBFS ( -6.1 dB)
+scene 4 treble +12 dB           : 960 frames, gains +0/+0/+12 dB, hr12=0, bypass=0, max |out - model| = 0
+        100 Hz  -12.0 ->  -18.1 dBFS ( -6.0 dB) |  1000 Hz  -12.1 ->  -18.0 dBFS ( -5.9 dB) | 10000 Hz  -14.1 ->   -8.2 dBFS ( +5.9 dB)
+scene 5 bypass                  : 480 frames, gains +0/+0/+12 dB, hr12=0, bypass=1, max |out - model| = 0
+        100 Hz  -12.0 ->  -18.1 dBFS ( -6.0 dB) |  1000 Hz  -12.1 ->  -18.1 dBFS ( -6.0 dB) | 10000 Hz  -14.1 ->  -20.1 dBFS ( -6.0 dB)
+scene 6 tones, all -6 dB, hr12  : 960 frames, gains -6/-6/-6 dB, hr12=1, bypass=0, max |out - model| = 0
+        100 Hz  -12.0 ->  -30.1 dBFS (-18.0 dB) |  1000 Hz  -12.0 ->  -30.1 dBFS (-18.0 dB) | 10000 Hz  -12.0 ->  -30.1 dBFS (-18.0 dB)
+change of each tone versus scene 1:
+   scene 2   100 Hz: +11.84 dB (expected +12)  ok
+   scene 2  1000 Hz:  +0.10 dB (expected +0)  ok
+   scene 2 10000 Hz:  +0.00 dB (expected +0)  ok
+   scene 3   100 Hz:  -0.16 dB (expected +0)  ok
+   scene 3  1000 Hz: -11.81 dB (expected -12)  ok
+   scene 3 10000 Hz:  -0.10 dB (expected +0)  ok
+   scene 4   100 Hz:  +0.00 dB (expected +0)  ok
+   scene 4  1000 Hz:  +0.09 dB (expected +0)  ok
+   scene 4 10000 Hz: +11.90 dB (expected +12)  ok
+model clip samples in the logged scenes: 0; LEDR[6] lit in 0 frames
+RESULT tb_eq_check PASS

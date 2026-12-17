@@ -1,0 +1,8 @@
+impulse 256
+step 416
+sine1k_tone5k 4800
+sine1k_white 4800
+chirp 9600
+fullscale_square 2400
+nyquist_max 600
+audio_noisy 96000

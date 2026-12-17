@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at lab2_top.v(24): object "SW" differs only in case from object "sw" in the same scope File: C:/Users/nguye/OneDrive/Desktop/FPGA_LAB/my_lab2/rtl/lab2_top.v Line: 24
+Info (10281): Verilog HDL Declaration information at fir_folded.v(30): object "P" differs only in case from object "p" in the same scope File: C:/Users/nguye/OneDrive/Desktop/FPGA_LAB/my_lab2/rtl/fir_folded.v Line: 30

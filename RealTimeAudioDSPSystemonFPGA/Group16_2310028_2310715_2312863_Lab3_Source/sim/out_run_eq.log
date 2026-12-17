@@ -1,0 +1,75 @@
+Reading D:/altera/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 10.1d
+
+# do run_eq.do 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module eq_core
+# -- Compiling module tb_eq
+# 
+# Top level modules:
+# 	tb_eq
+# file38565c0
+# vsim +VEC=impulse_flat +N=2048 -c -onfinish stop -quiet work.tb_eq 
+# VEC impulse_flat: 2048 samples, 2048 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT impulse_flat PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 1311445 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=impulse_bass_p12 +N=2048 -c -onfinish stop -quiet work.tb_eq 
+# VEC impulse_bass_p12: 2048 samples, 2048 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT impulse_bass_p12 PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 1311445 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=impulse_mid_m12 +N=2048 -c -onfinish stop -quiet work.tb_eq 
+# VEC impulse_mid_m12: 2048 samples, 2048 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT impulse_mid_m12 PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 1311445 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=impulse_treble_p12 +N=2048 -c -onfinish stop -quiet work.tb_eq 
+# VEC impulse_treble_p12: 2048 samples, 2048 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT impulse_treble_p12 PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 1311445 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=tones3 +N=33600 -c -onfinish stop -quiet work.tb_eq 
+# VEC tones3: 33600 samples, 33600 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT tones3 PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 21504725 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=chirp_log +N=48000 -c -onfinish stop -quiet work.tb_eq 
+# VEC chirp_log: 48000 samples, 48000 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT chirp_log PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 30720725 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=fullscale_boost +N=4800 -c -onfinish stop -quiet work.tb_eq 
+# VEC fullscale_boost: 4800 samples, 4800 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT fullscale_boost PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 3072725 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=music +N=96000 -c -onfinish stop -quiet work.tb_eq 
+# VEC music: 96000 samples, 96000 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT music PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 61440725 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 
+# vsim +VEC=random_settings +N=9600 -c -onfinish stop -quiet work.tb_eq 
+# VEC random_settings: 9600 samples, 9600 outputs, latency 49 clk | output mismatches 0, clip-flag mismatches 0
+# RESULT random_settings PASS
+# ** Note: $finish    : tb_eq.v(81)
+#    Time: 6144725 ns  Iteration: 1  Instance: /tb_eq
+# Break in Module tb_eq at tb_eq.v line 81
+# Stopped at tb_eq.v line 81 

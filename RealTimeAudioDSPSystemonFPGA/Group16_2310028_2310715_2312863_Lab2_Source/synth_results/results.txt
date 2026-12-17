@@ -1,0 +1,10 @@
+design             ALM   reg  DSP  Fmax MHz clk/sample    Msps lat clk  lat ns
+fir_baseline      1245  2474   32    133.98          1  133.98       1     7.5
+fir_folded_f2     5521  3140   32     70.09          3   23.36       4    57.1
+fir_folded_f4     2007  2171   16     82.05          5   16.41       6    73.1
+fir_folded_f8     1085  1702    8     84.15          9    9.35      10   118.8
+fir_folded_f16     740  1508    4     87.89         17    5.17      18   204.8
+fir_folded_f32     591  1463    2     97.69         33    2.96      34   348.0
+fir_folded_f64     537  1365    1     96.91         65    1.49      66   681.0
+iir_baseline       144   148   10     68.82          1   68.82       3    43.6
+iir_folded         206   359    1     63.56         11    5.78      11   173.1

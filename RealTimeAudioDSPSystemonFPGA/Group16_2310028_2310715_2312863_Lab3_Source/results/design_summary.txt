@@ -1,0 +1,33 @@
+=== 9 biquads (b0 b1 b2 -a1 -a2, Q2.24 integers) ===
+bass LP250 #1    in=x   [4390, 8780, 4390, 32778116, -16018459]   pole radius 0.977126
+bass LP250 #2    in=0   [4390, 8780, 4390, 32778116, -16018459]   pole radius 0.977126
+bass AP4k        in=1   [8012668, -21468670, 16777216, 21468670, -8012668]   pole radius 0.691080
+HP250 #1         in=x   [16393448, -32786895, 16393448, 32778116, -16018459]   pole radius 0.977126
+HP250 #2         in=3   [16393448, -32786895, 16393448, 32778116, -16018459]   pole radius 0.977126
+mid LP4k #1      in=4   [830304, 1660607, 830304, 21468670, -8012668]   pole radius 0.691080
+mid LP4k #2      in=5   [830304, 1660607, 830304, 21468670, -8012668]   pole radius 0.691080
+treble HP4k #1   in=4   [11564638, -23129277, 11564638, 21468670, -8012668]   pole radius 0.691080
+treble HP4k #2   in=7   [11564638, -23129277, 11564638, 21468670, -8012668]   pole radius 0.691080
+largest pole radius after quantisation: 0.977126  (< 1: stable)
+sum of the 3 bands at 0 dB, float coefs : -0.0000 .. +0.0000 dB
+sum of the 3 bands at 0 dB, Q2.24 coefs : -0.0003 .. +0.0010 dB
+max change of any band caused by coefficient rounding: 0.03092 dB
+same split with single Butterworth 2nd order: -24.83 .. -0.05 dB (not flat)
+
+=== band gains (float design) ===
+    50 Hz:  bass   -0.01 dB   mid  -55.93 dB   treble -208.99 dB
+   100 Hz:  bass   -0.22 dB   mid  -32.06 dB   treble -161.03 dB
+   250 Hz:  bass   -6.02 dB   mid   -6.02 dB   treble -103.15 dB
+  1000 Hz:  bass  -48.25 dB   mid   -0.06 dB   treble  -48.99 dB
+  4000 Hz:  bass  -97.13 dB   mid   -6.02 dB   treble   -6.02 dB
+ 10000 Hz:  bass -133.69 dB   mid  -36.68 dB   treble   -0.13 dB
+
+=== gain table (GW=16, GF=12) ===
+-12dB=1029  -9dB=1453  -6dB=2053  -3dB=2900  +0dB=4096  +3dB=5786  +6dB=8173  +9dB=11544  +12dB=16306
+
+=== fixed-point model vs floating point (chirp 20 Hz-20 kHz + white noise) ===
+gains (0, 0, 0)      : error rms 0.297 LSB, max 1.02 LSB, samples clipped 0.00 %
+gains (12, 0, 0)     : error rms 0.365 LSB, max 2.32 LSB, samples clipped 0.01 %
+gains (0, -12, 0)    : error rms 0.305 LSB, max 1.12 LSB, samples clipped 0.00 %
+gains (0, 0, 12)     : error rms 0.588 LSB, max 1.52 LSB, samples clipped 11.76 %
+gains (-12, 12, -12) : error rms 0.485 LSB, max 3.00 LSB, samples clipped 0.80 %

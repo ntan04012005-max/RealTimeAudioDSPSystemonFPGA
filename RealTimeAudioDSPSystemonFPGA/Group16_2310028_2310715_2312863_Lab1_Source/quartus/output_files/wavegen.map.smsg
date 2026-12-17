@@ -1,0 +1,1 @@
+Info (10281): Verilog HDL Declaration information at wavegen_top.v(20): object "SW" differs only in case from object "sw" in the same scope File: C:/Users/nguye/OneDrive/Desktop/FPGA_LAB/my_wavegen1/rtl/wavegen_top.v Line: 20

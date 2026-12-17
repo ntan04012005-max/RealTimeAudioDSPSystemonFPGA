@@ -1,0 +1,15 @@
+
+State Machine - |lab2_top|codec_init:u_cfg|st
+Name st.ST_GAP st.ST_WAIT st.ST_SEND st.ST_DELAY st.ST_DONE 
+st.ST_DELAY 0 0 0 0 0 
+st.ST_SEND 0 0 1 1 0 
+st.ST_WAIT 0 1 0 1 0 
+st.ST_GAP 1 0 0 1 0 
+st.ST_DONE 0 0 0 1 1 
+
+State Machine - |lab2_top|codec_init:u_cfg|i2c_master_wr:u_i2c|state
+Name state.S_STOP state.S_BIT state.S_START state.S_IDLE 
+state.S_IDLE 0 0 0 0 
+state.S_START 0 0 1 1 
+state.S_BIT 0 1 0 1 
+state.S_STOP 1 0 0 1 

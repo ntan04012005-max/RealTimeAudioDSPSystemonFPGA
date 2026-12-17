@@ -1,0 +1,10 @@
+design,ALM,registers,DSP,mem_bits,mults_per_output,clocks_per_sample,latency_clk,fmax_MHz,throughput_Msps,latency_ns
+fir_baseline,1245,2474,32,0,64,1,1,133.98,133.98,7.5
+fir_folded_f2,5521,3140,32,0,64,3,4,70.09,23.36,57.1
+fir_folded_f4,2007,2171,16,0,64,5,6,82.05,16.41,73.1
+fir_folded_f8,1085,1702,8,0,64,9,10,84.15,9.35,118.8
+fir_folded_f16,740,1508,4,0,64,17,18,87.89,5.17,204.8
+fir_folded_f32,591,1463,2,0,64,33,34,97.69,2.96,348.0
+fir_folded_f64,537,1365,1,0,64,65,66,96.91,1.49,681.0
+iir_baseline,144,148,10,0,10,1,3,68.82,68.82,43.6
+iir_folded,206,359,1,0,10,11,11,63.56,5.78,173.1

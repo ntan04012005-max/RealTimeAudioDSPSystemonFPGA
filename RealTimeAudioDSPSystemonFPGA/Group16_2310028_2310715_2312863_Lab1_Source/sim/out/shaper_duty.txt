@@ -1,0 +1,6 @@
+# duty_set duty_measured_percent
+10 10.0
+25 25.0
+50 50.0
+75 75.0
+90 90.0

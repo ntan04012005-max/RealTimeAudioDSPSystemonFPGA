@@ -1,0 +1,51 @@
+Reading D:/altera/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 10.1d
+
+# do run_top.do 
+# ../rtl
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module eq_core
+# -- Compiling module eq_ctrl
+# -- Compiling module eq_display
+# -- Compiling module tone_gen
+# -- Compiling module nco
+# -- Compiling module sine_rom
+# -- Compiling module debounce
+# -- Compiling module codec_init
+# -- Compiling module i2c_master_wr
+# -- Compiling module i2s_tx
+# -- Compiling module i2s_rx
+# -- Compiling module eq_top
+# -- Compiling module reset_sync
+# -- Compiling module pll_12m
+# -- Compiling module wm8731_model
+# -- Compiling module tb_eq_top
+# 
+# Top level modules:
+# 	tb_eq_top
+# vsim -c -onfinish stop -quiet work.tb_eq_top 
+# [WM8731 54459000 ns] R15 <= 0x000
+# [WM8731 95459000 ns] R6 <= 0x012
+# [WM8731 136459000 ns] R0 <= 0x017
+# [WM8731 177460000 ns] R1 <= 0x017
+# [WM8731 218460000 ns] R2 <= 0x079
+# [WM8731 259460000 ns] R3 <= 0x079
+# [WM8731 300461000 ns] R4 <= 0x012
+# [WM8731 341461000 ns] R5 <= 0x000
+# [WM8731 382461000 ns] R7 <= 0x00a
+# [WM8731 423462000 ns] R8 <= 0x001
+# [WM8731 464462000 ns] R9 <= 0x001
+# [WM8731 505462000 ns] R6 <= 0x002
+# [508296000] codec configured, nack = 0
+# [26752256000] scene 1 flat  HEX = 47 7f 7f 7f 40 21  LEDR = 0000001001
+# [53127467000] scene 2 bass +12  HEX = 47 7f 7f 79 24 21  LEDR = 0010001001
+# [79523511000] scene 3 mid -12  HEX = 46 7f 3f 79 24 21  LEDR = 0100001001
+# [105919556000] scene 4 treble +12  HEX = 09 7f 7f 79 24 21  LEDR = 1000001001
+# [118002986000] scene 5 bypass  HEX = 09 7f 7f 79 24 21  LEDR = 1000101001
+# [144336530000] scene 6 tones, all -6, hr12  HEX = 08 7f 7f 3f 02 21  LEDR = 1110010001
+# RESULT tb_eq_top LEDS OK
+# ** Note: $finish    : tb_eq_top.v(110)
+#    Time: 144336529683 ps  Iteration: 3  Instance: /tb_eq_top
+# Break in Module tb_eq_top at tb_eq_top.v line 110
+# Stopped at tb_eq_top.v line 110 
